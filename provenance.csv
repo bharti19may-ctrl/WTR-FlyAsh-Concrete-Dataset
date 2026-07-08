@@ -1,11 +1,11 @@
-source_id,row_count,source_reference,licence_or_permission,notes
-Ahmad_etal_2021,12,Ahmad etal 2021,Check publisher reuse terms,Literature-extracted row group; verify DOI/licence before public repository release
-Aiello_Leuzzi_2010,8,Aiello Leuzzi 2010,Check publisher reuse terms,Literature-extracted row group; verify DOI/licence before public repository release
-Angelin_etal_2019,6,Angelin etal 2019,Check publisher reuse terms,Literature-extracted row group; verify DOI/licence before public repository release
-Bravo_deBrito_2012,8,Bravo deBrito 2012,Check publisher reuse terms,Literature-extracted row group; verify DOI/licence before public repository release
-Liu_etal_2016,6,Liu etal 2016,Check publisher reuse terms,Literature-extracted row group; verify DOI/licence before public repository release
-Nur_etal_2021,8,Nur etal 2021,Check publisher reuse terms,Literature-extracted row group; verify DOI/licence before public repository release
-Oleksik_etal_2024,8,Oleksik etal 2024,Check publisher reuse terms,Literature-extracted row group; verify DOI/licence before public repository release
-Present_Study,14,Katihar Engineering College laboratory programme,Author-generated,14 compressive-strength rows from the present experimental matrix
-Thomas_Gupta_2016,10,Thomas Gupta 2016,Check publisher reuse terms,Literature-extracted row group; verify DOI/licence before public repository release
-UCI_Yeh1998,1030,Yeh IC (1998); UCI Concrete Compressive Strength dataset,CC BY 4.0 on UCI repository per peer-review note,1030 official UCI records; document DOI/licence before submission
+source_id,row_count,source_reference,data_origin,notes
+Ahmad_etal_2021,12,Ahmad et al. (2021),Published literature data,Values harmonised into common modelling fields
+Aiello_Leuzzi_2010,8,Aiello and Leuzzi (2010),Published literature data,Values harmonised into common modelling fields
+Angelin_etal_2019,6,Angelin et al. (2019),Published literature data,Values harmonised into common modelling fields
+Bravo_deBrito_2012,8,Bravo and de Brito (2012),Published literature data,Values harmonised into common modelling fields
+Liu_etal_2016,6,Liu et al. (2016),Published literature data,Values harmonised into common modelling fields
+Nur_etal_2021,8,Nur et al. (2021),Published literature data,Values harmonised into common modelling fields
+Oleksik_etal_2024,8,Oleksik et al. (2024),Published literature data,Values harmonised into common modelling fields
+Present_Study,14,Katihar Engineering College laboratory programme,Author-generated laboratory data,14 compressive-strength modelling rows; full n=3 specimen-level laboratory measurements are provided in the laboratory CSV files
+Thomas_Gupta_2016,10,Thomas and Gupta (2016),Published literature data,Values harmonised into common modelling fields
+UCI_Yeh1998,1030,Yeh IC (1998); UCI Concrete Compressive Strength dataset,Public machine-learning dataset,1030 official UCI records included with source label

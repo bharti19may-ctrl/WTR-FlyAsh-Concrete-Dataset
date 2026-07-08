@@ -1,5 +1,5 @@
 column,definition,unit,notes
-ID,Unique row identifier in the merged supplementary dataset,integer,Original/corrected dataset
+ID,Unique row identifier in the merged modelling dataset,integer,Original/corrected dataset
 Source,Dataset or literature source label,text,Original/corrected dataset
 Cement_kg,Cement content per cubic metre,kg/m3,Corrected for Present_Study so cement + fly ash = 403 kg/m3
 FlyAsh_kg,Pulverised-fuel ash content per cubic metre,kg/m3,"Binder replacement, not addition, for Present_Study"
