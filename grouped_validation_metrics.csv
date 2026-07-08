@@ -1,0 +1,13 @@
+validation_scheme,holdout_source,n_train,n_test,concrete_subgroup,RMSE,MAE,R2
+random_80_20_augmented_all_sources,mixed random test,888,222,all,6.355303468389447,5.028326544243168,0.8245999506244979
+random_80_20_UCI_only,UCI random test,824,206,conventional-dominant,5.960558704618683,4.784397426524417,0.8626531723424388
+leave_one_source_out_grouped,Ahmad_etal_2021,1098,12,conventional-dominant,5.277126576801879,4.398184366060366,0.6199466665125546
+leave_one_source_out_grouped,Aiello_Leuzzi_2010,1102,8,waste-modified,6.2999612124806035,5.74857200908326,0.2885829733930505
+leave_one_source_out_grouped,Angelin_etal_2019,1104,6,waste-modified,6.083743550721131,4.921121065467369,-0.023426513924615477
+leave_one_source_out_grouped,Bravo_deBrito_2012,1102,8,waste-modified,5.463130262073429,4.687045135348265,0.5461190596362359
+leave_one_source_out_grouped,Liu_etal_2016,1104,6,waste-modified,8.394478774877745,6.715960850749141,0.19581367039440956
+leave_one_source_out_grouped,Nur_etal_2021,1102,8,waste-modified,4.392579987133325,3.395729838643192,0.20162371187072692
+leave_one_source_out_grouped,Oleksik_etal_2024,1102,8,waste-modified,10.641400898208348,10.192536331732569,-5.216822019016713
+leave_one_source_out_grouped,Present_Study,1096,14,waste-modified,4.243378464544418,3.567375554214061,0.4645936824150396
+leave_one_source_out_grouped,Thomas_Gupta_2016,1100,10,waste-modified,5.526706991599743,4.70522374001118,0.39735438854475824
+leave_one_source_out_grouped,UCI_Yeh1998,80,1030,conventional-dominant,14.788564131393203,12.03610109490822,0.08643174099763162

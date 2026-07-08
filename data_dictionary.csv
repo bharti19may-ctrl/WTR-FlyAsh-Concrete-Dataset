@@ -1,0 +1,15 @@
+column,definition,unit,notes
+ID,Unique row identifier in the merged supplementary dataset,integer,Original/corrected dataset
+Source,Dataset or literature source label,text,Original/corrected dataset
+Cement_kg,Cement content per cubic metre,kg/m3,Corrected for Present_Study so cement + fly ash = 403 kg/m3
+FlyAsh_kg,Pulverised-fuel ash content per cubic metre,kg/m3,"Binder replacement, not addition, for Present_Study"
+Slag_kg,Ground granulated blast furnace slag content,kg/m3,As provided by source
+Water_kg,Water content per cubic metre,kg/m3,As provided by source
+SP_kg,Superplasticiser content per cubic metre,kg/m3,Zero where not reported
+CoarseAgg_kg,Coarse aggregate content per cubic metre,kg/m3,Adjusted for WTR replacement in Present_Study
+FineAgg_kg,Fine aggregate content per cubic metre,kg/m3,As reported
+Rubber_pct,Waste tyre rubber replacement level,%,Percentage of coarse aggregate volume where applicable
+FA_cement_pct,Fly ash replacement percentage,%,Percentage of binder/cement depending on source reporting
+WC_ratio,Water-binder or water-cement ratio,ratio,Present_Study corrected to 202/403 = 0.501
+Age_days,Specimen age at strength testing,days,As reported
+CS_MPa,Compressive strength,MPa,Target variable for ML modelling

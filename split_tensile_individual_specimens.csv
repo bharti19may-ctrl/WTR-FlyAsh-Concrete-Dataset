@@ -1,0 +1,19 @@
+cube_id,mix_id,failure_load_kn,cube_splitting_tensile_mpa,failure_pattern,remarks,avg_ft_reported_in_project_report_center_row
+R1F10-C1,R1F10,106.6,2.99,Vertical splitting,Normal behaviour,
+R1F10-C2,R1F10,102.6,2.88,Vertical splitting,Normal behaviour,2.89
+R1F10-C3,R1F10,100.6,2.8,Vertical splitting,Normal behaviour,
+R1F15-C1,R1F15,128.4,3.6,Complete splitting,Excellent Result,
+R1F15-C2,R1F15,139.0,3.88,Complete splitting,Excellent Result,3.68
+R1F15-C3,R1F15,126.1,3.56,Complete splitting,Excellent Result,
+R1F20-C1,R1F20,107.9,3.01,Complete splitting,Good Result,
+R1F20-C2,R1F20,127.5,3.56,Complete splitting,Excellent Result,3.31
+R1F20-C3,R1F20,120.4,3.36,Complete splitting,Good Result,
+R3F10-C1,R3F10,128.0,3.49,Complete splitting,Good Result,
+R3F10-C2,R3F10,94.6,2.66,Vertical splitting,Normal behaviour,3.11
+R3F10-C3,R3F10,114.6,3.18,Complete splitting,Good Result,
+R3F15-C1,R3F15,106.0,2.94,Vertical splitting,Normal behaviour,
+R3F15-C2,R3F15,102.0,2.9,Vertical splitting,Normal behaviour,2.9
+R3F15-C3,R3F15,104.0,2.86,Vertical splitting,Normal behaviour,
+R3F20-C1,R3F20,107.9,3.11,Complete splitting,Good Result,
+R3F20-C2,R3F20,97.1,2.69,Vertical splitting,Normal behaviour,2.83
+R3F20-C3,R3F20,96.8,2.7,Vertical splitting,Normal behaviour,

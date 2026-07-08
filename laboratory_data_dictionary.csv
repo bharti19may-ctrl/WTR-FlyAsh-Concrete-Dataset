@@ -1,0 +1,5 @@
+file,field,description
+laboratory_mix_proportions.csv,water_binder_ratio,Fixed water-to-total-binder ratio used for every mix.
+slump_results.csv,slump_mm,Measured slump used to assess fresh concrete workability.
+compressive_strength_summary.csv,cs_28d_cov_percent,Coefficient of variation for 28-day cube compressive strength replicates.
+laboratory_experimental_summary.csv,cylinder_equiv_tensile_mpa,Cube splitting tensile strength multiplied by lambda = 0.90.
